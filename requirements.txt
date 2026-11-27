@@ -1,0 +1,19 @@
+# LangChain 
+langchain_community
+langchain-core
+langserve
+
+# OpenAi Integration
+langchain-openai
+openai
+
+# UI
+streamlit
+
+# Enviorment Variables
+python-dotenv
+
+# utilities
+fastapi
+uvcorn
+sse_starlette
