@@ -1,19 +1,35 @@
-# LangChain 
-langchain_community
-langchain-core
-langserve
 
-# OpenAi Integration
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-chroma
 langchain-openai
+langserve
+langchain-lancedb
+
+# OpenAI
 openai
+
+# Vector Databases
+chromadb
+faiss-cpu
+lancedb
 
 # UI
 streamlit
 
-# Enviorment Variables
+# API / Backend
+fastapi
+uvicorn
+sse-starlette
+
+# Environment Variables
 python-dotenv
 
-# utilities
-fastapi
-uvcorn
-sse_starlette
+# Document Loaders
+beautifulsoup4
+pypdf
+
+# Data Processing
+numpy
